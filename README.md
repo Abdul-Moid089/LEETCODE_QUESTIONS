@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0645-set-mismatch) |
 | [0695-max-area-of-island](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0695-max-area-of-island) |
 | [0739-daily-temperatures](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0739-daily-temperatures) |
+| [0798-smallest-rotation-with-highest-score](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0798-smallest-rotation-with-highest-score) |
 | [0835-image-overlap](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0835-image-overlap) |
 | [0860-lemonade-change](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0860-lemonade-change) |
 | [0896-monotonic-array](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0896-monotonic-array) |
@@ -611,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0238-product-of-array-except-self) |
+| [0798-smallest-rotation-with-highest-score](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0798-smallest-rotation-with-highest-score) |
 | [1140-stone-game-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1352-product-of-the-last-k-numbers) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
