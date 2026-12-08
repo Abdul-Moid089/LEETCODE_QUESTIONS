@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0347-top-k-frequent-elements) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0119-pascals-triangle-ii) |
 | [0131-palindrome-partitioning](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0131-palindrome-partitioning) |
+| [0264-ugly-number-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0392-is-subsequence) |
@@ -543,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0292-nim-game) |
@@ -649,6 +652,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0219-contains-duplicate-ii) |
+| [0264-ugly-number-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
