@@ -389,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0025-reverse-nodes-in-k-group) |
 | [0326-power-of-three](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0342-power-of-four) |
 | [0394-decode-string](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/3483-unique-3-digit-even-numbers) |
@@ -555,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0342-power-of-four) |
 | [0400-nth-digit](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -753,6 +755,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0401-binary-watch) |
 | [0645-set-mismatch](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0645-set-mismatch) |
 | [1386-cinema-seat-allocation](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1386-cinema-seat-allocation) |
