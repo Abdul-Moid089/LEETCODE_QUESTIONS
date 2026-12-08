@@ -548,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0202-happy-number) |
+| [0223-rectangle-area](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0223-rectangle-area) |
 | [0263-ugly-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0268-missing-number) |
@@ -1018,6 +1019,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0223-rectangle-area) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Bracket Sequences
 |  |
