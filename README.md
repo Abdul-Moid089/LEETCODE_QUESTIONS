@@ -329,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0171-excel-sheet-column-number) |
 | [0301-remove-invalid-parentheses](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0301-remove-invalid-parentheses) |
 | [0392-is-subsequence](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0394-decode-string) |
 | [0500-keyboard-row](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0500-keyboard-row) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0678-valid-parenthesis-string](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0678-valid-parenthesis-string) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0025-reverse-nodes-in-k-group) |
 | [0326-power-of-three](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0326-power-of-three) |
+| [0394-decode-string](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/3483-unique-3-digit-even-numbers) |
 ## Sorting
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0155-min-stack) |
+| [0394-decode-string](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0394-decode-string) |
 | [0503-next-greater-element-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0739-daily-temperatures) |
