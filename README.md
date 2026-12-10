@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0264-ugly-number-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0355-design-twitter) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1631-path-with-minimum-effort](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1631-path-with-minimum-effort) |
@@ -688,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0355-design-twitter](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0355-design-twitter) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0500-keyboard-row](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0500-keyboard-row) |
 | [0645-set-mismatch](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0645-set-mismatch) |
@@ -916,12 +918,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0142-linked-list-cycle-ii) |
 | [0147-insertion-sort-list](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0147-insertion-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0160-intersection-of-two-linked-lists) |
+| [0355-design-twitter](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0355-design-twitter) |
 | [0622-design-circular-queue](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0622-design-circular-queue) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Design
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0155-min-stack) |
+| [0355-design-twitter](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0355-design-twitter) |
 | [0622-design-circular-queue](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0622-design-circular-queue) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1357-apply-discount-every-n-orders) |
