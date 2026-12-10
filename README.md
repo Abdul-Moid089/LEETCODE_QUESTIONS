@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0189-rotate-array) |
+| [0198-house-robber](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0219-contains-duplicate-ii) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0132-palindrome-partitioning-ii) |
+| [0198-house-robber](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0198-house-robber) |
 | [0264-ugly-number-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0322-coin-change) |
