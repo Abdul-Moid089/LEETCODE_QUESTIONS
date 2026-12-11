@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0132-palindrome-partitioning-ii) |
 | [0198-house-robber](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0198-house-robber) |
+| [0233-number-of-digit-one](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0233-number-of-digit-one) |
 | [0264-ugly-number-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0322-coin-change) |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0010-regular-expression-matching) |
 | [0024-swap-nodes-in-pairs](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0025-reverse-nodes-in-k-group) |
+| [0233-number-of-digit-one](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0233-number-of-digit-one) |
 | [0326-power-of-three](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0342-power-of-four) |
 | [0394-decode-string](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0394-decode-string) |
@@ -580,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0202-happy-number) |
 | [0223-rectangle-area](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0223-rectangle-area) |
+| [0233-number-of-digit-one](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0233-number-of-digit-one) |
 | [0263-ugly-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0268-missing-number) |
