@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0617-merge-two-binary-trees) |
 | [0623-add-one-row-to-tree](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0623-add-one-row-to-tree) |
 | [0695-max-area-of-island](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0743-network-delay-time) |
 | [0934-shortest-bridge](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0934-shortest-bridge) |
 | [0994-rotting-oranges](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1096-brace-expansion-ii) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0743-network-delay-time) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2076-process-restricted-friend-requests](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/2076-process-restricted-friend-requests) |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0355-design-twitter) |
+| [0743-network-delay-time](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0743-network-delay-time) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1631-path-with-minimum-effort](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1631-path-with-minimum-effort) |
@@ -241,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0743-network-delay-time) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3620-network-recovery-pathways](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/3620-network-recovery-pathways) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -535,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0617-merge-two-binary-trees) |
 | [0623-add-one-row-to-tree](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0623-add-one-row-to-tree) |
 | [0695-max-area-of-island](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0743-network-delay-time) |
 | [0934-shortest-bridge](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0934-shortest-bridge) |
 | [1202-smallest-string-with-swaps](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -1145,6 +1150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1631-path-with-minimum-effort) |
 ## Algorithm X
 |  |
