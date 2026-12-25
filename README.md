@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0617-merge-two-binary-trees) |
 | [0623-add-one-row-to-tree](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0623-add-one-row-to-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0743-network-delay-time) |
 | [0934-shortest-bridge](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0934-shortest-bridge) |
@@ -549,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0617-merge-two-binary-trees) |
 | [0623-add-one-row-to-tree](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0623-add-one-row-to-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0743-network-delay-time) |
 | [0934-shortest-bridge](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0934-shortest-bridge) |
@@ -616,6 +618,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0672-bulb-switcher-ii) |
 | [1140-stone-game-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1352-product-of-the-last-k-numbers) |
@@ -826,6 +829,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0401-binary-watch) |
 | [0645-set-mismatch](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Abdul-Moid089/LEETCODE_QUESTIONS/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
